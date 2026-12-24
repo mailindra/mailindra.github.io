@@ -1,76 +1,86 @@
-# Theme: https://mmistakes.github.io/minimal-mistakes/docs/configuration/
-remote_theme: "mmistakes/minimal-mistakes@4.28.1"
-minimal_mistakes_skin: "default"
+# Theme settings: https://github.com/cotes2020/jekyll-theme-chirpy
+theme: jekyll-theme-chirpy
 
-# Site
-locale: "en-US"
+lang: en
+timezone: Asia/Jakarta
+
 title: "Mailindra Tech"
-title_separator: "-"
-name: "Ronny Mailindra"
+tagline: "Programming, Technology, and Life"
 description: "Programming, Technology, and Life"
 url: "https://mailindra.github.io"
 baseurl: ""
-repository: "mailindra/mailindra.github.io"
 
-author:
+github:
+  username: mailindra
+
+social:
   name: "Ronny Mailindra"
-  bio: "Programmer, Writer"
-  location: "Indonesia"
   links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/mailindra"
+    - https://github.com/mailindra
 
-footer:
-  links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/mailindra"
+toc: true
+paginate: 10
 
-# Reading and build
-permalink: /:categories/:title/
-paginate: 5
-paginate_path: /page:num/
-excerpt_separator: "\n\n"
-markdown: kramdown
+# Leave empty to follow the reader's light or dark setting
+theme_mode:
 
-include:
-  - _pages
-exclude:
-  - Gemfile
-  - Gemfile.lock
-  - LICENSE
-  - README.md
-  - vendor
-
-plugins:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jekyll-include-cache
-  - jekyll-remote-theme
+pwa:
+  enabled: false
 
 kramdown:
-  input: GFM
-  hard_wrap: false
-  auto_ids: true
+  footnote_backlink: "&#8617;&#xfe0e;"
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
 
-sass:
-  style: compressed
-
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
+collections:
+  tabs:
+    output: true
+    sort_by: order
 
 defaults:
   - scope:
       path: ""
       type: posts
     values:
-      layout: single
-      author_profile: true
-      read_time: true
-      share: true
-      related: true
+      layout: post
+      toc: true
+      permalink: /posts/:title/
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
+      permalink: /:title/
+
+sass:
+  style: compressed
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore:
+    envs: [development]
+
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    tag: /tags/:name/
+    category: /categories/:name/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

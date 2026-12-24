@@ -1,8 +1,6 @@
 ---
-title: "About"
-layout: single
-permalink: /about/
-author_profile: true
+icon: fas fa-info-circle
+order: 4
 ---
 
 I'm Ronny Mailindra, a programmer and writer based in Indonesia.
