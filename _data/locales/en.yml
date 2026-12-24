@@ -1,0 +1,6 @@
+# Overrides the theme's default, which publishes posts under CC BY 4.0
+copyright:
+  license:
+    template: false
+  brief: All rights reserved.
+  verbose: All rights reserved.
