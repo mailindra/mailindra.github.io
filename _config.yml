@@ -9,6 +9,7 @@ title_separator: "-"
 name: "Ronny Mailindra"
 description: "Programming, Technology, and Life"
 url: "https://mailindra.github.io"
+baseurl: ""
 repository: "mailindra/mailindra.github.io"
 
 author:
